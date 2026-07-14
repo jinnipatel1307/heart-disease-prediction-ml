@@ -79,7 +79,7 @@ For the best experience, run `app.py`.
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/<your-username>/heart-disease-prediction-ml.git
+   git clone https://github.com/Jinni Patel/heart-disease-prediction-ml.git
    cd heart-disease-prediction-ml
    ```
 
@@ -106,5 +106,3 @@ For the best experience, run `app.py`.
 | **Model Comparison** | Metrics table for all 4 models, accuracy/recall bar charts, confusion matrix, classification report, and cross-validation results |
 | **Feature Importance** | Feature importance chart for the best-selected model (Random Forest / XGBoost) |
 | **Predict** | Interactive form to enter patient details and get a real-time heart disease prediction with confidence score |
-
----
