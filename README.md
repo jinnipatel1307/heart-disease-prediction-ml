@@ -79,7 +79,7 @@ For the best experience, run `app.py`.
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/Jinni Patel/heart-disease-prediction-ml.git
+   git clone https://github.com/jinnipatel1307/heart-disease-prediction-ml.git
    cd heart-disease-prediction-ml
    ```
 
